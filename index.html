@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>양다연 · 포트폴리오</title>
+<meta name="description" content="양다연의 프로젝트 포트폴리오와 학습 블로그">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  :root {
+    --bg: #fafaf7; --card: #fff; --text: #1d1d1f; --muted: #5f6368;
+    --line: #e6e6e1; --brand: #2f7d5b; --brand-soft: #e7f2ec;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: Pretendard, system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; word-break: keep-all; }
+  a { color: inherit; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+
+  header { position: sticky; top: 0; z-index: 10; background: rgba(250,250,247,.9); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+  .logo { font-weight: 700; text-decoration: none; }
+  nav { display: flex; gap: 20px; }
+  nav a { text-decoration: none; color: var(--muted); font-size: 15px; }
+  nav a:hover, nav a:focus-visible { color: var(--text); }
+
+  .hero { padding-top: 96px; padding-bottom: 72px; }
+  .badge { display: inline-block; padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); font-size: 14px; color: var(--muted); }
+  .hero h1 { font-size: clamp(32px, 5vw, 52px); line-height: 1.25; margin: 20px 0 16px; letter-spacing: -0.02em; }
+  .hero h1 em { font-style: normal; color: var(--brand); }
+  .hero p { color: var(--muted); font-size: 18px; margin: 0 0 32px; max-width: 620px; }
+  .btns { display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn { padding: 12px 22px; border-radius: 10px; text-decoration: none; font-weight: 600; border: 1px solid var(--line); background: var(--card); }
+  .btn.primary { background: var(--brand); border-color: var(--brand); color: #fff; }
+  .btn:hover { filter: brightness(.96); }
+
+  section { padding: 56px 0; }
+  h2 { font-size: 28px; margin: 0 0 8px; }
+  .sub { color: var(--muted); margin: 0 0 28px; }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 12px; }
+  .meta { font-size: 13px; color: var(--muted); }
+  .tag { display: inline-block; padding: 2px 8px; border-radius: 6px; background: var(--brand-soft); color: var(--brand); font-size: 12px; font-weight: 600; margin-right: 6px; }
+  .card h3 { margin: 0; font-size: 22px; }
+  .card p { margin: 0; }
+  .role { font-size: 14px; }
+  .role b { display: block; font-size: 12px; color: var(--muted); font-weight: 600; }
+  .result { font-size: 14px; padding: 10px 12px; border-radius: 8px; background: var(--bg); }
+  .stack { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 0; padding: 0; }
+  .stack li { font-size: 12px; padding: 2px 8px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted); }
+  .links { margin-top: auto; display: flex; gap: 16px; font-size: 14px; font-weight: 600; }
+  .links a { color: var(--brand); text-decoration: none; }
+  .links a:hover { text-decoration: underline; }
+
+  .blog { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 32px; display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; }
+  .blog h2 { margin-bottom: 4px; }
+  .blog p { margin: 0; color: var(--muted); }
+
+  .about ul { margin: 0; padding-left: 20px; }
+  .about li { margin-bottom: 8px; }
+
+  footer { padding: 40px 0; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
+  a:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+  @media (max-width: 600px) { nav { gap: 14px; } nav a { font-size: 14px; } .hero { padding-top: 64px; padding-bottom: 48px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="/">dayeon's portfolio</a>
+    <nav aria-label="주요 메뉴">
+      <a href="#projects">Projects</a>
+      <a href="/my-blog/">Blog</a>
+      <a href="#about">About</a>
+      <a href="https://github.com/yang7493">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <span class="badge">양다연 · Backend Developer</span>
+    <h1>보이지 않는 곳의 문제를<br><em>재현하고, 끝까지 고치는</em> 개발자</h1>
+    <p>권한 검사, 동시성, 도메인 경계처럼 잘 드러나지 않는 문제를 재현해 원인을 찾고, 고친 뒤에는 테스트로 다시 생기지 않게 막습니다.</p>
+    <div class="btns">
+      <a class="btn primary" href="#projects">프로젝트 보기</a>
+      <a class="btn" href="/my-blog/">학습 블로그</a>
+    </div>
+  </div>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>프로젝트</h2>
+      <p class="sub">제가 맡은 역할과 직접 해결한 문제를 중심으로 정리했습니다.</p>
+      <div class="grid">
+
+        <article class="card">
+          <div class="meta"><span class="tag">팀</span>2026.11 – 12 · 다다익선 · 4명</div>
+          <h3>돌아올개</h3>
+          <p>재방문 시기가 지난 반려동물을 찾아 연락하고, 실제로 다시 왔는지까지 확인하는 동물병원 CRM</p>
+          <div class="role"><b>내 역할</b>도메인 설계 · 접종 규칙 · 연락(contact) 도메인</div>
+          <div class="result">동시 저장 교착 199회 → 0회, 도메인 간 상호 참조 제거</div>
+          <ul class="stack" aria-label="기술"><li>Spring Boot</li><li>MySQL 8.0</li><li>JdbcTemplate</li></ul>
+          <div class="links"><a href="/my-blog/project/2026/12/10/doraolgae-domain-cycle-and-deadlock.html">자세히 보기 →</a><a href="/my-blog/project/2026/12/10/doraolgae-presentation-slides.html">발표 장표</a></div>
+        </article>
+
+        <article class="card">
+          <div class="meta"><span class="tag">팀</span>2026.11.03 – 11.12 · 삼도류 · 4명</div>
+          <h3>GRAVIT</h3>
+          <p>팀 레포의 이슈·PR을 3D 우주정거장 사무실로 보여 주는 팀 프로젝트용 학습 플랫폼</p>
+          <div class="role"><b>내 역할</b>백엔드 — 인증·인가 · 사무실 · GitHub 동기화</div>
+          <div class="result">사무실 API 49개의 인가 누락을 PR마다 CI가 자동 검사</div>
+          <ul class="stack" aria-label="기술"><li>Spring Boot 4</li><li>Spring Security</li><li>MySQL 8.4</li><li>Flyway</li><li>GitHub App</li></ul>
+          <div class="links"><a href="/my-blog/project/2026/11/12/gravit-workspace-authorization.html">자세히 보기 →</a><a href="/my-blog/project/2026/11/13/gravit-showcase.html">산출물</a></div>
+        </article>
+
+        <article class="card">
+          <div class="meta"><span class="tag">개인</span>2026.09.23 · 1일 아이디어 해커톤</div>
+          <h3>Turtle</h3>
+          <p>웹캠으로 자세를 분석해 거북목이 되면 바로 알려 주는 웹앱. 영상은 브라우저 밖으로 나가지 않음</p>
+          <div class="role"><b>내 역할</b>기획 · 개발 · 배포 (1인)</div>
+          <div class="result">가려지는 귀 대신 눈을 기준점으로 바꿔 오탐 해결</div>
+          <ul class="stack" aria-label="기술"><li>JavaScript</li><li>MediaPipe</li><li>Web Worker</li><li>Vercel</li></ul>
+          <div class="links"><a href="/my-blog/project/2026/09/23/turtle-neck-detector-webapp.html">자세히 보기 →</a><a href="https://turtle-puce.vercel.app">사이트</a><a href="https://github.com/yang7493/Turtle">코드</a></div>
+        </article>
+
+        <article class="card">
+          <div class="meta"><span class="tag">팀</span>2026.09.07 – 09.21 · 인사팀 · 4명</div>
+          <h3>p:nder</h3>
+          <p>목적지만 입력하면 AI가 동선과 일정을 짜 주는 플래너</p>
+          <div class="role"><b>내 역할</b>AI 도우미 · AI 동선 생성 · 초대·공유 권한</div>
+          <div class="result">URL만 바꾸면 편집 권한을 얻던 취약점을 토큰 분리로 제거</div>
+          <ul class="stack" aria-label="기술"><li>Next.js</li><li>Gemini API</li><li>Kakao API</li><li>Vercel</li></ul>
+          <div class="links"><a href="/my-blog/project/2026/09/22/pinder-ai-route-planner.html">자세히 보기 →</a><a href="https://pinder-one.vercel.app/">사이트</a></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="blog">
+        <div>
+          <h2>학습 블로그</h2>
+          <p>배운 개념과 프로젝트 기록을 매일 정리하고 있습니다.</p>
+        </div>
+        <a class="btn primary" href="/my-blog/">블로그로 가기 →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="wrap">
+      <h2>About</h2>
+      <p class="sub">프로젝트를 거치며 굳어진 원칙입니다.</p>
+      <ul>
+        <li><b>서버가 아는 사실로 판단합니다.</b> 클라이언트가 보낸 값은 바뀔 수 있다는 전제로 권한을 설계합니다.</li>
+        <li><b>원인을 재현하고 숫자로 확인합니다.</b> 증상을 덮지 않고, 고친 뒤 원인이 사라졌는지 측정합니다.</li>
+        <li><b>사람이 챙기던 규칙은 테스트로 옮깁니다.</b> 팀원이 코드를 늘려도 규칙이 지켜지게 합니다.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 양다연 · <a href="https://github.com/yang7493">github.com/yang7493</a></div>
+</footer>
+</body>
+</html>
