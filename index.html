@@ -162,11 +162,14 @@
     .hello { font-size: 18px; }
     .rows li { gap: 8px; }
     .rows b { min-width: 62px; }
-    .qs, .needs { grid-template-columns: 1fr; }
-    .needs { gap: 28px; }
+    .qs, .needs { gap: 14px; }
+    .q { padding: 22px 18px; }
+    .q p { font-size: 14.5px; }
   }
   /* 휴대폰에서는 세 칸이 너무 좁아서 세로로 쌓는다 */
   @media (max-width: 700px) {
+    .qs, .needs { grid-template-columns: 1fr; }
+    .needs { gap: 28px; }
     .sheet { grid-template-columns: 1fr; }
     .col + .col { border-left: 0; border-top: 1px solid var(--line); padding-top: 22px; margin-top: 22px; }
   }
