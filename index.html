@@ -33,15 +33,15 @@
   .files summary:hover .big-folder { transform: translateY(-4px); }
   .grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px 4px; justify-items: center; max-width: 720px; margin: 0 auto; animation: drop .25s ease-out; }
   @keyframes drop { from { opacity: 0; transform: translateY(-16px); } }
-  .title .dev { display: block; font-family: Unbounded, sans-serif; color: var(--accent); font-weight: 400; font-size: clamp(24px, 3.4vw, 46px); line-height: 1; letter-spacing: -0.03em; margin-bottom: 10px; }
+  .title .dev { display: block; font-family: Unbounded, sans-serif; color: var(--accent); font-weight: 400; font-size: clamp(20px, 3.4vw, 46px); line-height: 1; letter-spacing: -0.03em; margin-bottom: 10px; }
   .title h1 { margin: 0; }
   .title h1 svg { display: block; width: min(84vw, 800px); margin: 0 auto; overflow: visible; }
   .title h1 text { font: 600 100px Unbounded, sans-serif; fill: var(--ink); }
   .title h1 .ink { fill: none; stroke: var(--ink); stroke-width: 17; }
   .title h1 .hot { fill: none; stroke: var(--accent); stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
-  .title h1 .box { fill: none; stroke: var(--accent); stroke-width: 1.4; }
-  .title h1 .grip { fill: var(--bg); stroke: var(--accent); stroke-width: 1.4; }
-  .title h1 .tip text { font: 600 9px Consolas, Menlo, monospace; fill: #fff; }
+  .title h1 .link { fill: none; stroke: #c9c9d2; stroke-width: 1.6; }
+  .title h1 .node { fill: var(--accent); }
+  .title h1 .port { fill: #fff; stroke: var(--accent); stroke-width: 2.6; }
   .files .year { font-weight: 700; font-size: 5.6px; letter-spacing: 0.02em; fill: #fff; text-anchor: middle; }
   .files .cursor { position: absolute; left: calc(50% + 165px); bottom: 100px; width: 44px; }
 
@@ -150,7 +150,6 @@
     .desk { min-height: 0; }
     .grid { gap: 20px 4px; }
     .files summary { width: 200px; }
-    .title h1 .tip { display: none; }
     .files .cursor { width: 32px; left: calc(50% + 80px); bottom: 95px; }
     .item { width: 84px; font-size: 12px; }
     .item svg { width: 60px; height: 50px; }
@@ -193,22 +192,21 @@
   <div class="desk">
     <div class="title">
       <span class="dev" aria-hidden="true">developer</span>
-      <!-- o = 터미널 표정(>_), f = 함수 기호 ƒ, o = 전원 버튼, lio = 개발자 도구 선택 상자 -->
-      <h1><svg viewBox="0 6 518 140" role="img" aria-label="portfolio">
+      <!-- o = 터미널 표정(>_), f = 함수 기호 ƒ, 뒤쪽 o 두 개 = 서로 연결된 신경망 노드 -->
+      <h1 aria-label="portfolio"><svg viewBox="0 6 511 140" aria-hidden="true">
+        <path class="link" d="M345 43L419-14L478 43M366 4L473 2"/>
+        <path class="hot" style="stroke-width:2.6" d="M345 43L366 4L419-14L473 2L478 43"/>
         <text x="0" y="100">p</text>
         <path class="ink" d="M91.5 70a24 24 0 0 0 48 0" stroke-linecap="round"/>
         <path class="hot" d="M96 34l12 9-12 9M119 52h17"/>
         <text x="151" y="100">r</text>
         <text x="206" y="100">t</text>
         <path class="hot" style="stroke-width:12" d="M322 27C317 8 300 9 295 34L276 116C271 139 252 141 246 125M268 53H302"/>
-        <path class="ink" d="M326.5 48.5a28.5 28.5 0 1 0 35 0"/>
-        <path class="hot" style="stroke-width:11" d="M344 41v24"/>
-        <text x="381" y="100">l</text>
-        <text x="408" y="100">i</text>
-        <text x="434" y="100">o</text>
-        <path class="box" d="M383.5 12H516V109H383.5z"/>
-        <path class="grip" d="M380.5 9h6v6h-6zM513 9h6v6h-6zM380.5 106h6v6h-6zM513 106h6v6h-6z"/>
-        <g class="tip"><rect x="383.5" y="117" width="68" height="16" rx="3" fill="var(--accent)"/><text x="417.5" y="128" text-anchor="middle">h1.portfolio</text></g>
+        <text x="382" y="100">l</text>
+        <text x="409" y="100">i</text>
+        <circle class="ink" cx="345" cy="71.5" r="28.5"/><circle class="ink" cx="478" cy="71.5" r="28.5"/>
+        <g class="node"><circle cx="345" cy="71.5" r="8"/><circle cx="478" cy="71.5" r="8"/><circle cx="366" cy="4" r="5.5"/><circle cx="419" cy="-14" r="5.5"/><circle cx="473" cy="2" r="5.5"/></g>
+        <g class="port"><circle cx="345" cy="43" r="5.5"/><circle cx="478" cy="43" r="5.5"/></g>
       </svg></h1>
     </div>
 
