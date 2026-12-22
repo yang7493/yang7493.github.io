@@ -109,8 +109,6 @@
   .proj-head h3 { font-size: 30px; font-weight: 800; margin: 8px 0 2px; }
   .proj-head .meta { font-size: 14px; color: var(--muted); margin: 0 0 14px; }
   .proj-head p { margin: 0; }
-  .live { display: inline-block; margin-top: 18px; padding: 10px 24px; border-radius: 999px; background: var(--ink); color: #fff; font-size: 15px; font-weight: 700; }
-  .live:hover { background: var(--accent); }
   .qs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-bottom: 36px; }
   .q { padding: 24px; display: flex; flex-direction: column; }
   .q small { font-size: 13px; color: var(--muted); margin-bottom: 10px; }
@@ -187,7 +185,7 @@
   #viewer button:hover { background: rgba(255,255,255,.15); }
   #viewer .close { position: absolute; top: 10px; right: 10px; background: rgba(17,17,17,.6); }
 
-  .links { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+  .links { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-top: 18px; }
   .links a { padding: 9px 20px; border-radius: 999px; background: #fff; border: 1px solid var(--line); font-size: 14px; font-weight: 600; }
   .links a:first-child { background: var(--ink); color: #fff; border-color: var(--ink); }
   .links a:hover { border-color: var(--accent); color: var(--accent); }
@@ -395,6 +393,7 @@
           <h3>돌아올개</h3>
           <p class="meta">팀 프로젝트 · 다다익선 4명 · 2026.11 – 12</p>
           <p>재방문 시기가 지난 반려동물을 찾아 연락하고, 실제로 다시 왔는지까지 확인하는 동물병원 CRM</p>
+          <div class="links"><a href="/my-blog/project/2026/12/10/doraolgae-domain-cycle-and-deadlock.html">자세히 보기</a><a href="/my-blog/project/2026/12/10/doraolgae-presentation-slides.html">발표 장표</a></div>
         </div>
         <div class="qs">
           <div class="q glass"><small>Q. 무엇이 문제였나요?</small><p>데스크와 미용사가 같은 아이를 동시에 저장하면 <strong>200번 중 199번 교착</strong>이 났어요. 문자 규칙은 두 도메인에 흩어져 서로를 참조했어요.</p></div>
@@ -436,7 +435,6 @@
           <p class="deck-head"><b>개인 발표</b>8장 · 옆으로 넘겨 보고, 누르면 크게 열려요</p>
           <div class="strip"></div>
         </div>
-        <div class="links"><a href="/my-blog/project/2026/12/10/doraolgae-domain-cycle-and-deadlock.html">자세히 보기</a><a href="/my-blog/project/2026/12/10/doraolgae-presentation-slides.html">발표 장표</a></div>
       </article>
 
       <article class="proj" id="gravit">
@@ -445,7 +443,7 @@
           <h3>GRAVIT</h3>
           <p class="meta">팀 프로젝트 · 삼도류 4명 · 2026.11.03 – 11.12</p>
           <p>팀 레포의 이슈·PR을 3D 우주정거장 사무실로 보여 주는 팀 프로젝트용 학습 플랫폼</p>
-          <a class="live" href="https://gravit-showcase.vercel.app/" target="_blank" rel="noopener">쇼케이스 사이트 바로가기 ↗</a>
+          <div class="links"><a href="https://gravit-showcase.vercel.app/" target="_blank" rel="noopener">쇼케이스 사이트 바로가기 ↗</a><a href="/my-blog/project/2026/11/12/gravit-workspace-authorization.html">자세히 보기</a><a href="/my-blog/project/2026/11/12/gravit-presentation-slides.html">발표 장표</a><a href="/my-blog/project/2026/11/13/gravit-showcase.html">산출물</a></div>
         </div>
         <div class="qs">
           <div class="q glass"><small>Q. 무엇이 문제였나요?</small><p>주소의 사무실 번호만 바꿔 <strong>다른 팀 데이터를 보려는 요청</strong>을 모두 막아야 했어요. API는 4명이 동시에 늘려 가고 있었어요.</p></div>
@@ -488,7 +486,6 @@
           <p class="deck-head"><b>개인 발표</b>14장 · 옆으로 넘겨 보고, 누르면 크게 열려요</p>
           <div class="strip"></div>
         </div>
-        <div class="links"><a href="/my-blog/project/2026/11/12/gravit-workspace-authorization.html">자세히 보기</a><a href="/my-blog/project/2026/11/12/gravit-presentation-slides.html">발표 장표</a><a href="/my-blog/project/2026/11/13/gravit-showcase.html">산출물</a></div>
       </article>
 
       <article class="proj" id="turtle">
@@ -497,7 +494,7 @@
           <h3>Turtle</h3>
           <p class="meta">개인 프로젝트 · 1일 아이디어 해커톤 · 2026.09.23</p>
           <p>웹캠으로 자세를 분석해 거북목이 되면 바로 알려 주는 웹앱</p>
-          <a class="live" href="https://turtle-puce.vercel.app/" target="_blank" rel="noopener">배포 사이트 바로가기 ↗</a>
+          <div class="links"><a href="https://turtle-puce.vercel.app/" target="_blank" rel="noopener">배포 사이트 바로가기 ↗</a><a href="/my-blog/project/2026/09/23/turtle-neck-detector-webapp.html">자세히 보기</a><a href="https://github.com/yang7493/Turtle">코드</a></div>
         </div>
         <div class="qs">
           <div class="q glass"><small>Q. 무엇이 문제였나요?</small><p>머리카락이 귀를 가리면 <strong>바르게 앉아도 거북목</strong>으로 판정됐어요. 다른 탭에 다녀오면 분석도 멈췄어요.</p></div>
@@ -534,7 +531,6 @@
             <label class="more" for="arch-turtle-1">← 한눈에 보기</label>
           </div>
         </section>
-        <div class="links"><a href="/my-blog/project/2026/09/23/turtle-neck-detector-webapp.html">자세히 보기</a><a href="https://github.com/yang7493/Turtle">코드</a></div>
       </article>
 
       <article class="proj" id="pinder">
@@ -543,7 +539,7 @@
           <h3>p:nder</h3>
           <p class="meta">팀 프로젝트 · 인사팀 4명 · 2026.09.07 – 09.21</p>
           <p>목적지만 입력하면 AI가 동선과 일정을 짜 주는 플래너</p>
-          <a class="live" href="https://pinder-one.vercel.app/" target="_blank" rel="noopener">배포 사이트 바로가기 ↗</a>
+          <div class="links"><a href="https://pinder-one.vercel.app/" target="_blank" rel="noopener">배포 사이트 바로가기 ↗</a><a href="/my-blog/project/2026/09/22/pinder-ai-route-planner.html">자세히 보기</a></div>
         </div>
         <div class="qs">
           <div class="q glass"><small>Q. 무엇이 문제였나요?</small><p>보기 전용 링크의 <strong>URL 파라미터만 바꾸면 편집 권한</strong>을 얻을 수 있었어요. AI 답변은 잘리거나 형식이 깨졌어요.</p></div>
@@ -581,7 +577,6 @@
             <label class="more" for="arch-pinder-1">← 한눈에 보기</label>
           </div>
         </section>
-        <div class="links"><a href="/my-blog/project/2026/09/22/pinder-ai-route-planner.html">자세히 보기</a></div>
       </article>
     </div>
   </section>
