@@ -26,11 +26,11 @@
   /* ---------- 바탕화면 첫 화면 ---------- */
   .desk { position: relative; height: min(820px, 92vh); min-height: 640px;
     background: radial-gradient(60% 45% at 50% 100%, var(--glow), transparent 70%); }
-  .title { position: absolute; left: 50%; top: 48%; transform: translate(-50%, -50%); text-align: center; width: max-content; }
+  .title { position: absolute; left: 50%; top: 48%; transform: translate(-50%, -50%); text-align: center; width: max-content; padding-bottom: 201px; }
   .title .big-folder { position: absolute; left: 50%; top: 58%; width: 300px; transform: translateX(-50%); opacity: .9; }
   .title .dev { position: relative; display: block; color: var(--accent); font-weight: 500; font-size: clamp(34px, 4.4vw, 60px); line-height: 1; letter-spacing: -0.03em; margin-bottom: 10px; }
   .title h1 { position: relative; margin: 0; font-weight: 700; font-size: clamp(70px, 11vw, 152px); line-height: .9; letter-spacing: -0.045em; }
-  .title .year { position: relative; display: block; margin-top: 150px; font-weight: 600; font-size: 32px; letter-spacing: 0.04em; color: #fff; }
+  .title .year { font-weight: 700; font-size: 7px; letter-spacing: 0.02em; fill: #fff; text-anchor: middle; }
   .title .cursor { position: absolute; right: 10%; top: 72%; width: 44px; }
 
   .item { position: absolute; display: flex; flex-direction: column; align-items: center; gap: 6px; width: 120px; font-size: 13px; text-align: center; transition: transform .15s; }
@@ -139,9 +139,8 @@
   @media (max-width: 900px) {
     .top { padding: 20px 20px 0; font-size: 14px; }
     .desk { height: auto; min-height: 0; padding: 48px 16px 40px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px 4px; justify-items: center; }
-    .title { position: relative; left: auto; top: auto; transform: none; grid-column: 1 / -1; margin: 24px 0 56px; width: auto; }
+    .title { position: relative; left: auto; top: auto; transform: none; grid-column: 1 / -1; margin: 24px 0 56px; width: auto; padding-bottom: 155px; }
     .title .big-folder { width: 200px; }
-    .title .year { margin-top: 110px; font-size: 28px; }
     .title .cursor { width: 32px; }
     .item { position: static; width: 84px; font-size: 12px; }
     .item svg { width: 60px; height: 50px; }
@@ -183,10 +182,9 @@
 <main>
   <div class="desk">
     <div class="title">
-      <svg class="big-folder" viewBox="0 0 100 80" aria-hidden="true"><use href="#folder"/></svg>
+      <svg class="big-folder" viewBox="0 0 100 80" role="img" aria-label="2026"><use href="#folder"/><text class="year" x="20" y="14.6">(2026)</text></svg>
       <span class="dev" aria-hidden="true">developer</span>
       <h1>portfolio</h1>
-      <span class="year">(2026)</span>
       <svg class="cursor" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2l16 11-7 1.5 4 7-3 1.5-4-7L5 21z" fill="#fff" stroke="#111" stroke-width="1.4" stroke-linejoin="round"/></svg>
     </div>
 
