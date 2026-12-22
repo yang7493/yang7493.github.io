@@ -6,7 +6,7 @@
 <title>양다연 · 포트폴리오</title>
 <meta name="description" content="백엔드 개발자 양다연의 프로젝트 포트폴리오와 학습 블로그">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.3/packages/wanted-sans/fonts/webfonts/variable/split/WantedSansVariable.min.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700&display=swap">
 <style>
   :root {
     --bg: #fbfbfd; --ink: #111; --muted: #707070; --accent: #d97757; --glow: #f8d9cc;
@@ -33,15 +33,14 @@
   .files summary:hover .big-folder { transform: translateY(-4px); }
   .grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px 4px; justify-items: center; max-width: 720px; margin: 0 auto; animation: drop .25s ease-out; }
   @keyframes drop { from { opacity: 0; transform: translateY(-16px); } }
-  .title .dev { display: block; font-family: Unbounded, sans-serif; color: var(--accent); font-weight: 400; font-size: clamp(20px, 3.4vw, 46px); line-height: 1; letter-spacing: -0.03em; margin-bottom: 10px; }
+  .title .dev { display: block; font-family: "Inter Tight", sans-serif; color: var(--accent); font-weight: 500; font-size: clamp(20px, 3.4vw, 46px); line-height: 1; letter-spacing: -0.03em; margin-bottom: 10px; }
   .title h1 { margin: 0; }
-  .title h1 svg { display: block; width: min(84vw, 800px); margin: 0 auto; overflow: visible; }
-  .title h1 text { font: 600 100px Unbounded, sans-serif; fill: var(--ink); }
-  .title h1 .ink { fill: none; stroke: var(--ink); stroke-width: 17; }
-  .title h1 .hot { fill: none; stroke: var(--accent); stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
-  .title h1 .link { fill: none; stroke: #c9c9d2; stroke-width: 1.6; }
+  .title h1 svg { display: block; width: min(84vw, 760px); margin: 0 auto; overflow: visible; }
+  .title h1 text { font: 700 100px "Inter Tight", sans-serif; fill: var(--ink); }
+  .title h1 .hot { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .title h1 .link { fill: none; stroke: #c9c9d2; stroke-width: 1.2; }
   .title h1 .node { fill: var(--accent); }
-  .title h1 .port { fill: #fff; stroke: var(--accent); stroke-width: 2.6; }
+  .title h1 .port { fill: #fff; stroke: var(--accent); stroke-width: 2; }
   .files .year { font-weight: 700; font-size: 5.6px; letter-spacing: 0.02em; fill: #fff; text-anchor: middle; }
   .files .cursor { position: absolute; left: calc(50% + 165px); bottom: 100px; width: 44px; }
 
@@ -192,21 +191,14 @@
   <div class="desk">
     <div class="title">
       <span class="dev" aria-hidden="true">developer</span>
-      <!-- o = 터미널 표정(>_), f = 함수 기호 ƒ, 뒤쪽 o 두 개 = 서로 연결된 신경망 노드 -->
-      <h1 aria-label="portfolio"><svg viewBox="0 6 511 140" aria-hidden="true">
-        <path class="link" d="M345 43L419-14L478 43M366 4L473 2"/>
-        <path class="hot" style="stroke-width:2.6" d="M345 43L366 4L419-14L473 2L478 43"/>
-        <text x="0" y="100">p</text>
-        <path class="ink" d="M91.5 70a24 24 0 0 0 48 0" stroke-linecap="round"/>
-        <path class="hot" d="M96 34l12 9-12 9M119 52h17"/>
-        <text x="151" y="100">r</text>
-        <text x="206" y="100">t</text>
-        <path class="hot" style="stroke-width:12" d="M322 27C317 8 300 9 295 34L276 116C271 139 252 141 246 125M268 53H302"/>
-        <text x="382" y="100">l</text>
-        <text x="409" y="100">i</text>
-        <circle class="ink" cx="345" cy="71.5" r="28.5"/><circle class="ink" cx="478" cy="71.5" r="28.5"/>
-        <g class="node"><circle cx="345" cy="71.5" r="8"/><circle cx="478" cy="71.5" r="8"/><circle cx="366" cy="4" r="5.5"/><circle cx="419" cy="-14" r="5.5"/><circle cx="473" cy="2" r="5.5"/></g>
-        <g class="port"><circle cx="345" cy="43" r="5.5"/><circle cx="478" cy="43" r="5.5"/></g>
+      <!-- p = 크기 조절 선택 상자, 뒤쪽 o 두 개 = 서로 연결된 신경망 노드 -->
+      <h1 aria-label="portfolio"><svg viewBox="-4 10 400 122" aria-hidden="true">
+        <path class="link" d="M262 50L314 1L365 50M278 16L350 14"/>
+        <path class="hot" d="M262 50L278 16L314 1L350 14L365 50"/>
+        <text x="0" y="100">p</text><text x="64.5" y="100">o</text><text x="121.5" y="100">r</text><text x="161.5" y="100">t</text><text x="198" y="100">f</text><text x="233" y="100">o</text><text x="290" y="100">l</text><text x="313" y="100">i</text><text x="336" y="100">o</text>
+        <g class="node"><circle cx="262" cy="72.5" r="6"/><circle cx="365" cy="72.5" r="6"/><circle cx="278" cy="16" r="4.2"/><circle cx="314" cy="1" r="4.2"/><circle cx="350" cy="14" r="4.2"/></g>
+        <g class="port"><circle cx="262" cy="50" r="4"/><circle cx="365" cy="50" r="4"/></g>
+        <path class="hot" style="stroke-width:1.2" d="M0 38H63V126H0z"/><path class="port" style="stroke-width:1.2" d="M-2.5 35.5h5v5h-5zM29 35.5h5v5h-5zM60.5 35.5h5v5h-5zM-2.5 79.5h5v5h-5zM60.5 79.5h5v5h-5zM-2.5 123.5h5v5h-5zM29 123.5h5v5h-5zM60.5 123.5h5v5h-5z"/>
       </svg></h1>
     </div>
 
