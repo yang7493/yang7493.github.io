@@ -25,14 +25,21 @@
   .top .r { text-align: right; }
 
   /* ---------- 바탕화면 첫 화면 ---------- */
-  .desk { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px 4px; justify-items: center; padding: 48px max(16px, calc(50% - 360px)) 32px;
+  .desk { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px 4px; justify-items: center; padding: 32px max(16px, calc(50% - 360px)) 32px;
     background: radial-gradient(60% 45% at 50% 100%, var(--glow), transparent 70%); }
   .title { position: relative; grid-column: 1 / -1; text-align: center; width: max-content; margin-bottom: 12px; }
-  .title .big-folder { display: block; width: 300px; margin: 24px auto 0; opacity: .9; }
+  .title .big-folder { display: block; width: 300px; margin: 10px auto 0; opacity: .9; }
   .title .dev { display: block; font-family: Unbounded, sans-serif; color: var(--accent); font-weight: 400; font-size: clamp(24px, 3.4vw, 46px); line-height: 1; letter-spacing: -0.03em; margin-bottom: 10px; }
-  .title h1 { margin: 0; font-family: Unbounded, sans-serif; font-weight: 600; font-size: clamp(50px, 11vw, 152px); line-height: 1; letter-spacing: -0.03em; }
+  .title h1 { margin: 0; }
+  .title h1 svg { display: block; width: min(84vw, 800px); margin: 0 auto; overflow: visible; }
+  .title h1 text { font: 600 100px Unbounded, sans-serif; fill: var(--ink); }
+  .title h1 .ink { fill: none; stroke: var(--ink); stroke-width: 17; }
+  .title h1 .hot { fill: none; stroke: var(--accent); stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+  .title h1 .box { fill: none; stroke: var(--accent); stroke-width: 1.4; }
+  .title h1 .grip { fill: var(--bg); stroke: var(--accent); stroke-width: 1.4; }
+  .title h1 .tip text { font: 600 9px Consolas, Menlo, monospace; fill: #fff; }
   .title .year { font-weight: 700; font-size: 5.6px; letter-spacing: 0.02em; fill: #fff; text-anchor: middle; }
-  .title .cursor { position: absolute; left: calc(50% + 165px); bottom: 110px; width: 44px; }
+  .title .cursor { position: absolute; left: calc(50% + 165px); bottom: 100px; width: 44px; }
 
   .item { display: flex; flex-direction: column; align-items: center; gap: 6px; width: 120px; font-size: 13px; text-align: center; transition: transform .15s; }
   .item:hover { transform: translateY(-4px); }
@@ -137,6 +144,7 @@
     .top { padding: 20px 20px 0; font-size: 14px; }
     .desk { gap: 20px 4px; }
     .title .big-folder { width: 200px; }
+    .title h1 .tip { display: none; }
     .title .cursor { width: 32px; left: calc(50% + 80px); bottom: 95px; }
     .item { width: 84px; font-size: 12px; }
     .item svg { width: 60px; height: 50px; }
@@ -180,7 +188,23 @@
   <div class="desk">
     <div class="title">
       <span class="dev" aria-hidden="true">developer</span>
-      <h1>portfolio</h1>
+      <!-- o = 터미널 표정(>_), f = 함수 기호 ƒ, o = 전원 버튼, lio = 개발자 도구 선택 상자 -->
+      <h1><svg viewBox="0 6 518 140" role="img" aria-label="portfolio">
+        <text x="0" y="100">p</text>
+        <path class="ink" d="M91.5 70a24 24 0 0 0 48 0" stroke-linecap="round"/>
+        <path class="hot" d="M96 34l12 9-12 9M119 52h17"/>
+        <text x="151" y="100">r</text>
+        <text x="206" y="100">t</text>
+        <path class="hot" style="stroke-width:12" d="M322 27C317 8 300 9 295 34L276 116C271 139 252 141 246 125M268 53H302"/>
+        <path class="ink" d="M326.5 48.5a28.5 28.5 0 1 0 35 0"/>
+        <path class="hot" style="stroke-width:11" d="M344 41v24"/>
+        <text x="381" y="100">l</text>
+        <text x="408" y="100">i</text>
+        <text x="434" y="100">o</text>
+        <path class="box" d="M383.5 12H516V109H383.5z"/>
+        <path class="grip" d="M380.5 9h6v6h-6zM513 9h6v6h-6zM380.5 106h6v6h-6zM513 106h6v6h-6z"/>
+        <g class="tip"><rect x="383.5" y="117" width="68" height="16" rx="3" fill="var(--accent)"/><text x="417.5" y="128" text-anchor="middle">h1.portfolio</text></g>
+      </svg></h1>
       <svg class="big-folder" viewBox="0 0 100 80" role="img" aria-label="2026"><use href="#folder"/><text class="year" x="20" y="11.8">2026</text></svg>
       <svg class="cursor" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2l16 11-7 1.5 4 7-3 1.5-4-7L5 21z" fill="#fff" stroke="#111" stroke-width="1.4" stroke-linejoin="round"/></svg>
     </div>
