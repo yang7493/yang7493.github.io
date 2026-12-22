@@ -326,7 +326,7 @@
           <p>팀 레포의 이슈·PR을 3D 우주정거장 사무실로 보여 주는 팀 프로젝트용 학습 플랫폼</p>
         </div>
         <div class="qs">
-          <div class="q glass"><small>Q. 무엇이 문제였나요?</small><p>주소의 사무실 번호만 바꾸면 <strong>다른 팀 데이터가 보일 수 있는</strong> 구조였어요. API는 4명이 동시에 늘려 가고 있었어요.</p></div>
+          <div class="q glass"><small>Q. 무엇이 문제였나요?</small><p>주소의 사무실 번호만 바꿔 <strong>다른 팀 데이터를 보려는 요청</strong>을 모두 막아야 했어요. API는 4명이 동시에 늘려 가고 있었어요.</p></div>
           <div class="q glass"><small>Q. 어떻게 해결했나요?</small><p>요청마다 <strong>세션의 소속과 경로의 사무실 번호를 비교</strong>했어요. 모든 사무실 경로를 자동으로 모아 <strong>인가 누락을 잡는 테스트</strong>도 만들었어요.</p></div>
           <div class="q glass"><small>Q. 결과는요?</small><p>사무실 API <strong>49개를 PR마다 CI가 검사</strong>해요(동료 API 29개 포함). 코드 검증에서도 다른 사무실 접근 <strong>59건이 모두 차단</strong>됐어요.</p></div>
         </div>
